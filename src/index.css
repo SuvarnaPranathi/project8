@@ -1,0 +1,10 @@
+html, body, #root{
+  margin: 0;
+  height: 100%;
+  font-family:Arial, Helvetica, sans-serif;
+  background:rgb(149, 200, 250)
+
+}
+:focus{
+    outline: none;
+}
